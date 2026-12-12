@@ -1,0 +1,190 @@
+# Introduction to Information Security
+
+## Principles of InfoSec 
+
+InfoSec operates under a set of fundamental guiding principles.
+Relevant not only to professionals but also individuals and entities interacting with information systems.
+Absolutely crucial.
+
+### 1. Confidentiality
+ - Ensures accessibility of information to only to those authorized to have access
+
+### 2. Integrity
+- Maintains and assures the accuracy and completeness of data over its entire life cycle
+
+### 3. Availability 
+- Ensures that information is accessible to authorized users when needed
+
+### 4. Non-repudiation
+- Ensures that a party cannot deny the authenticity of their signature on a document or a sending of a message that they originated.
+
+### 5. Authentication
+- Verifies the identity of a user, process, or device.
+
+### 6. Privacy
+Focuses on the proper handling of sensitive personal information.
+
+
+## Processes in Information Security
+InfoSec involves a set of processes designed to protect an organization's data and InfoSys from unauth access, misuse, disclosure, destruction and disruption. Ensuring confidentiality, integrity and availability (the CIA Triad).
+
+### 1. Risk Assessment
+- Identifies and evaluates potential threats and vulnerabilities
+
+### 2. Security Planning
+- Develops strategies to address Identified risks
+
+### 3. Implementation of Security Controls
+- Puts security plans into action
+
+### 4. Monitoring and Detection
+- Continuously watches for security events and anomalies, uses tools like SIEM systems and intrusion detection systems.
+
+### 5. Incident Response 
+- Reacts to detected security incidents
+
+### 6. Disaster Recovery
+- Focuses on restoring systems and data after a major incident
+
+### 7. Continuous Improvement
+- Reviews and learns from security incidents and near-misses.
+
+
+## Purpose of Information Security
+The primary purposes include
+
+- Protecting sensitive data from unauthorized access
+- Ensures business continuity
+- Maintains regulatory compliance
+- Preserving brand reputation
+- Safeguarding intellectual property
+- Enabling secure digital transformation
+
+### Tools in Information Security
+InfoSec professionals use a wide array of tools. As a beginner in penetration testing, the following are very important.
+
+#### Firewalls
+- Control incoming and outgoing network traffic
+
+#### Intrusion Detection/Prevention Systems (IDS/IPS)
+- Monitor for and block suspicious activity
+
+#### Security Information and Event Management (SIEM) systems
+- Collect and analyze security event data
+
+#### Vulnerability scanners
+- Identify potential weaknesses in systems and applications
+
+#### Penetration testing tools
+- Simulate attacks to find vulnerabilities (e.g., Metasploit, Burp Suite)
+
+#### Encryption tools
+- Protect data confidentiality and integrity
+
+#### Access control systems
+- Manage user permissions and authentication
+
+Security awareness training platforms
+- Educate users about security best practices
+
+
+For penetration testing specifically, you need be familiar with many tools and OSes including but not limited to 
+
+- Linux, Windows, MacOS
+- Nmap: Network scanning and discovery
+- Wireshark: Network protocol analysis
+- Metasploit: Exploitation framework
+- Burp Suite: Web application security testing
+- John the Ripper: Password cracking
+
+Ethical and legal implications of using these tools must be noted
+
+# InfoSec Domains
+
+## Network Security
+Safeguards the data and devices on your network, ensuring their safety from external and internal threats.
+
+It is a crucial component of information security.
+
+Several key elements work together to form a comprehensive protection strategy, and may include:
+
+### Firewalls
+-  Act as barriers between trusted internal networks and untrusted external  networks, filtering traffic.
+
+### Intrusion Detection and Prevention Systems (IDS/IPS)
+- Monitor network traffic for suspicious activities and take automated actions to detect or block potential threats.
+
+### Virtual Private Networks (VPNs)
+- Provide secure, encrypted connections over public networks, ensuring data privacy and integrity during transmission. (e.g Global Protect VPN as we use at UKZN)
+
+### Access control mechanisms
+- Includes authentication and authorization protocols to ensure only legitimate users can access network resources. e.g Login credentials and 2FA to access the *Learn* page
+
+### Encryption technologies
+- Protect sensetive data both in transit and at rest, rendering it unreadable to unauthorized parties.
+
+
+
+Diligent mail carrier analogy, safeguarding the CIA triad, confidentiality, integrity and availability.
+
+- Uniform + ID badge = Authentication mechanisms
+- Locked mailbag = Firewall
+- Carrier's vigilant eye = IDS/IPS
+- Secure courier services for highly confidential documents = VPNs
+- Use of tamper-evident seals = Encryption technologies
+
+Cybersecurity threats can range from finacially motivated attacks, such as ransomware and data theft, to state-sponsered espionage and hackivism. Potential consequences can be extremely severe. Plus increasing adoption of cloud computing, IoT devices and remote work arrangements significantly expands the attack surface for potential threats.
+
+
+### Responsibility
+Typically falls under the purview of an organization's IT department, specifically the network security team. Often led by a Network Security Manager who reports to the Chief Information Security Officer (CISO). 
+
+
+
+## Application Security
+A critical component of information security and often a significant factor in breaches if not properly implemented. Focuses on protecting software applications from external threats throughout their entire lifecycle. Encompasses a wide range of tools and methodologies.
+
+Primary goal is to ensure that applications are developed, deployed and maintained in a manner that preserves confidentiality, integrity and availability (CIA Triad).
+
+It begins at the earliest stage of the software development lifecycle and continues. It involves a combination of secure conding practices, rigorous test procedures and the implementation of various security controls. Developers play a role by writing code that adheres to security practices and is resistant to common vulnerabilities such as SQL injection, cross-site scriptiong (XSS), and buffer overflows.
+
+House design analogy : Pseudo-code
+
+### Pseudo-Software-Application
+
+#### 1. Start Building the House (Develop the App)
+- Locks on doors and windows = Authentication
+- Strong walls and materials = Solid code
+- Waterproof roof = Encrypted data
+
+#### 2. Inspect the House for Weak Spots (Test for Vulnerabilities)
+- Test if locks are working = Penetration testing
+- Look for cracks in walls = Check for code bugs and weak spots
+- Test roof with water to ensure it doesn't leak during a storm
+
+#### 3. Keep the House Safe Over Time (Ongoing Security Monitoring)
+- Install security cameras = Monitoring the app regularly
+- Fix cracks and replace broken locks = Regular updates to fix vulnerabilites or bugs
+
+if the test_if_locks_are_working() process goes wrong, e.g checker skips testing a door, it leaves a vulnerable entry point.
+
+**Security by Design** - An approach where security is not built on to the app after the fact, but rather into it *ab initio*.
+However, security doesn't stop at the app's code.
+
+When creating an app, developers think about security from the planning stage, this can include
+
+-  Threat modeling: Like imagining the ways someone might break into the house
+- Secure code reviews: Checking for weak spots
+- Servers and databases: If these are vulnurable, so is the whole app
+- Authentication and authorization: Like high-quality locks, authentication ensures that only the right people get in, authorization ensures that they can only access data they're allowed to
+
+
+### Application Security Responsibility
+Typically falls to several distinct roles within an organisation
+- App developers: writing secure code an implementing security features
+- Security architects: Design overall structure of application and supporting infrastructure
+- IT Ops teams: Maintain security of the production environment where applications run
+- Application Security Manager / CISO: Setting application security policies, ensuring compliance with relevant security standards and regulations.
+
+Testing the security of an application is also crucial, often done by specialized security or penetration testers, using a variety of tools. It is not a one-time effort, but an ongoing process, as new vulnurabilities and attack techniques are constantly emerging.
+
