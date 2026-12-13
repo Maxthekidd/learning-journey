@@ -188,3 +188,42 @@ Typically falls to several distinct roles within an organisation
 
 Testing the security of an application is also crucial, often done by specialized security or penetration testers, using a variety of tools. It is not a one-time effort, but an ongoing process, as new vulnurabilities and attack techniques are constantly emerging.
 
+
+## Operational Security
+Often abbreviated as OpSec, is a crucial part of an organization's overall security strategy. It encompasses the processes, practices and decisions related to handling and protecting data assets throughout their lifecycle. The primary goal of OpSec is to maintain a secure environment for an organization's day-to-day operations, ensuring that information remains Confidential, Intact and Available only to authorized individuals.
+
+The birthday party analogy
+- You're planning a big birthday party and have precious items that you don't want to get lost/damaged during the event. OpSec is like the plan you put in place to keep these valuables safe as the party goes on.
+
+This is the process:
+
+### 1. Assets Identification
+- First figure out which items are the most important to protect, these are your **critical information assets**
+
+### 2. Threat Identification
+- You think about what could go wrong, e.g. could some one knock over your gaming console, or wander into your room and misplace your jewellery.
+
+### 3. Vulnurability Identification
+- Take action to prevent identified threat from materializing, e.g restricting access to certain areas of the house, or keeping an eye on guests who get close to the prized possessions. Measures like passwords, security badges, or surveillance cameras.
+
+### 4. Access Control
+- Very important. Deciding who gets to enter your room or handle specific iteams, maybe your trusted best friend. Companies use OpSec to determine who can access sensitive data.
+
+### 5. Monitoring
+- During the party, you stay alert. If guests wander into areas they shouldn't, adjust your plan, maybe you close doors and politely request them to stay in common areas. OpSec is similar, it's a continuous process that adapts to new threats and adapts to keep everything secure.
+
+
+One of the key aspects, as mentioned, is access control. Determining who should have access to what. It includes the implementation of authentication mechanisms, such as multi-factor authentication, as well as authorization systems (to ensure that users can only access information and systems that they need for their roles). Regular audits of access rights are also crucial, ensuring that permissions that are no longer required are revoked.
+
+Another important component is **asset management**, specifically the maintaining of an up-to-date inventory of all information assets, including hardware, software and data. Understanding what assets exist, where, and their importance to the organization is crucial for implementing appropriate security measures.
+
+**Change management** is also a significant part of OpSec. Organizations frequently need to implement changes to their systems and processes. With OpSec, you ensure that these changes are made in a controlled manner with proper testing and approval processes in place. This helps prevent unintended security vulnerabilitie from being introduced during updates or modifications to systems.
+
+Finally, this brings us to **security awareness training**, crucial in ensuring that all employees understand their role in maintaining the security of their organization. This includes educating staff about phishing attacks, the importance of strong passwords, and the proper handling of software information
+
+### OpSec Responsibiliy
+Typically falls on the Information Security team, led by the CISO, who works closely with other departments such as IT, HR, and Legal to ensure that security measures are aligned with business needs and regulatory requirements, or an equivalent role.
+
+It is however important that OpSec is not solely the responsibility of the security team, as it requires cooperation and commitment from all levels of the organization, from front-line employees to top-level executives.
+
+Testing of Operational Security measures is often carried out my internal teams or external consultants specializing in penetration testing and security assessments. These test help identify weaknesses in the organization's security posture, allowing for improvements to be made before real attackers can exploit vulnurabilities. Penetration testers may attempt to bypass access controls, exploit misconfigurations, or use social engineering tactics to test the effectiveness of OpSec measures.
