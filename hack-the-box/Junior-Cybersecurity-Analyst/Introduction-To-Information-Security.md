@@ -198,7 +198,7 @@ The birthday party analogy
 This is the process:
 
 ### 1. Assets Identification
-- First figure out which items are the most important to protect, these are your **critical information assets**
+- First figure out which items are the most important to protect, these are your **critical information assets**.
 
 ### 2. Threat Identification
 - You think about what could go wrong, e.g. could some one knock over your gaming console, or wander into your room and misplace your jewellery.
@@ -207,17 +207,17 @@ This is the process:
 - Take action to prevent identified threat from materializing, e.g restricting access to certain areas of the house, or keeping an eye on guests who get close to the prized possessions. Measures like passwords, security badges, or surveillance cameras.
 
 ### 4. Access Control
-- Very important. Deciding who gets to enter your room or handle specific iteams, maybe your trusted best friend. Companies use OpSec to determine who can access sensitive data.
+- Very important. Deciding who gets to enter your room or handle specific items, maybe your trusted best friend. Companies use OpSec to determine who can access sensitive data.
 
 ### 5. Monitoring
 - During the party, you stay alert. If guests wander into areas they shouldn't, adjust your plan, maybe you close doors and politely request them to stay in common areas. OpSec is similar, it's a continuous process that adapts to new threats and adapts to keep everything secure.
 
 
-One of the key aspects, as mentioned, is access control. Determining who should have access to what. It includes the implementation of authentication mechanisms, such as multi-factor authentication, as well as authorization systems (to ensure that users can only access information and systems that they need for their roles). Regular audits of access rights are also crucial, ensuring that permissions that are no longer required are revoked.
+One of the key aspects, as mentioned, is **access control**. Determining who should have access to what. It includes the implementation of authentication mechanisms, such as multi-factor authentication, as well as authorization systems (to ensure that users can only access information and systems that they need for their roles). Regular audits of access rights are also crucial, ensuring that permissions that are no longer required are revoked.
 
 Another important component is **asset management**, specifically the maintaining of an up-to-date inventory of all information assets, including hardware, software and data. Understanding what assets exist, where, and their importance to the organization is crucial for implementing appropriate security measures.
 
-**Change management** is also a significant part of OpSec. Organizations frequently need to implement changes to their systems and processes. With OpSec, you ensure that these changes are made in a controlled manner with proper testing and approval processes in place. This helps prevent unintended security vulnerabilitie from being introduced during updates or modifications to systems.
+**Change management** is also a significant part of OpSec. Organizations frequently need to implement changes to their systems and processes. With OpSec, you ensure that these changes are made in a controlled manner with proper testing and approval processes in place. This helps prevent unintended security vulnerabilities from being introduced during updates or modifications to systems.
 
 Finally, this brings us to **security awareness training**, crucial in ensuring that all employees understand their role in maintaining the security of their organization. This includes educating staff about phishing attacks, the importance of strong passwords, and the proper handling of software information
 
