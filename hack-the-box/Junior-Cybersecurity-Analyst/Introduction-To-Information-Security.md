@@ -144,9 +144,9 @@ Typically falls under the purview of an organization's IT department, specifical
 ## Application Security
 A critical component of information security and often a significant factor in breaches if not properly implemented. Focuses on protecting software applications from external threats throughout their entire lifecycle. Encompasses a wide range of tools and methodologies.
 
-Primary goal is to ensure that applications are developed, deployed and maintained in a manner that preserves confidentiality, integrity and availability (CIA Triad).
+Primary goal is to ensure that applications are developed, deployed and maintained in a manner that preserves **confidentiality**, **integrity** and **availability** (CIA Triad).
 
-It begins at the earliest stage of the software development lifecycle and continues. It involves a combination of secure conding practices, rigorous test procedures and the implementation of various security controls. Developers play a role by writing code that adheres to security practices and is resistant to common vulnerabilities such as SQL injection, cross-site scriptiong (XSS), and buffer overflows.
+It begins at the earliest stage of the software development lifecycle and continues. It involves a combination of secure coding practices, rigorous test procedures and the implementation of various security controls. Developers play a role by writing code that adheres to security practices and is resistant to common vulnerabilities such as SQL injection, cross-site scripting (XSS), and buffer overflows.
 
 House design analogy : Pseudo-code
 
