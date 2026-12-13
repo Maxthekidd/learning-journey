@@ -227,3 +227,27 @@ Typically falls on the Information Security team, led by the CISO, who works clo
 It is however important that OpSec is not solely the responsibility of the security team, as it requires cooperation and commitment from all levels of the organization, from front-line employees to top-level executives.
 
 Testing of Operational Security measures is often carried out my internal teams or external consultants specializing in penetration testing and security assessments. These test help identify weaknesses in the organization's security posture, allowing for improvements to be made before real attackers can exploit vulnurabilities. Penetration testers may attempt to bypass access controls, exploit misconfigurations, or use social engineering tactics to test the effectiveness of OpSec measures.
+
+
+## Disaster Recovery and Business Continuity
+DR and BC are critical components of an organization's resilience strategy, designed to ensure that a company can continue to operate in the face of significant disruptions. Natural disasters like earthquakes or floods and man-made disasters like terrorist and cyber attacks. While often mentioned together, the two concepts have distinct focuses and methodologies. 
+
+The goal of Disaster Recovery is to minimize downtime and data loss, ensuring that the organization can quickly resume it's essential functions  A typical DR  plan includes detailed procedures for backing up data, replicating systems and failover to alternate sites or cloud environmrnts.
+
+The concert analogy
+- Hosting a big concern in a park, everything planned, but then it starts raining or there is a power outage.
+- DR and BC are like your backup plans to keep the show going despite the unexpected issues.
+
+**Disaster Recovery**
+- Think of it as like bringing an umbrella or generator to the concert. DR Focuses on restoring the critical parts that have failed so that the event can continue with minimal interruption. In a business, it involves steps to recover important systems and data after something bad happens, it's about getting the essential pieces back up and running as quickly as possible.
+
+**Business  Continuity**
+- This is a broader plan. It's like having a contingency for moving the concert indoors if the weather forecast looks bad or arranging for an acoustic performance if all else failed. BC ensures that no matter what happens, the business can keep going, even if adjustments are needed. For companies, BC means figuring out how to maintain operations during and after a disruption. This could involve employees working from home, using alternate suppliers or relocating to a temporary office.
+
+A well-developed DR/BC strategy can mean the difference between an organisation weathering a crisis or succumbing to it. These plans not only protect against financial losses, but maintain customer trust, meet regulatory requirements, and safeguard an organization's reputation.
+
+
+### Responsibility
+Typically falls to a dedicated team within an organization, often led by a Business Continuity Manager or a similar role. Working close with IT, operations and executive leadership to develop, implement and maintain DR/BC plans. They conduct risk assessments, identify critical business functions, set **Recovery Time Objectives (RTOs)** and **Recovery Point Objectives (RPOs)**, and design strategies to meet said objectives.
+
+Penetration testers can play a valuable role in this process, helping to identify vulnerabilities that could compromise DR and BC efforts and testing the effectiveness of recovery procedures.
