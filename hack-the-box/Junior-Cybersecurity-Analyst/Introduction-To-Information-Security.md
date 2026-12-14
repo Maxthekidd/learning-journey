@@ -144,9 +144,9 @@ Typically falls under the purview of an organization's IT department, specifical
 ## Application Security
 A critical component of information security and often a significant factor in breaches if not properly implemented. Focuses on protecting software applications from external threats throughout their entire lifecycle. Encompasses a wide range of tools and methodologies.
 
-Primary goal is to ensure that applications are developed, deployed and maintained in a manner that preserves **confidentiality**, **integrity** and **availability** (CIA Triad).
+Primary goal is to ensure that applications are developed, deployed and maintained in a manner that preserves confidentiality, integrity and availability (CIA Triad).
 
-It begins at the earliest stage of the software development lifecycle and continues. It involves a combination of secure coding practices, rigorous test procedures and the implementation of various security controls. Developers play a role by writing code that adheres to security practices and is resistant to common vulnerabilities such as SQL injection, cross-site scripting (XSS), and buffer overflows.
+It begins at the earliest stage of the software development lifecycle and continues. It involves a combination of secure conding practices, rigorous test procedures and the implementation of various security controls. Developers play a role by writing code that adheres to security practices and is resistant to common vulnerabilities such as SQL injection, cross-site scriptiong (XSS), and buffer overflows.
 
 House design analogy : Pseudo-code
 
@@ -198,7 +198,7 @@ The birthday party analogy
 This is the process:
 
 ### 1. Assets Identification
-- First figure out which items are the most important to protect, these are your **critical information assets**.
+- First figure out which items are the most important to protect, these are your **critical information assets**
 
 ### 2. Threat Identification
 - You think about what could go wrong, e.g. could some one knock over your gaming console, or wander into your room and misplace your jewellery.
@@ -207,17 +207,17 @@ This is the process:
 - Take action to prevent identified threat from materializing, e.g restricting access to certain areas of the house, or keeping an eye on guests who get close to the prized possessions. Measures like passwords, security badges, or surveillance cameras.
 
 ### 4. Access Control
-- Very important. Deciding who gets to enter your room or handle specific items, maybe your trusted best friend. Companies use OpSec to determine who can access sensitive data.
+- Very important. Deciding who gets to enter your room or handle specific iteams, maybe your trusted best friend. Companies use OpSec to determine who can access sensitive data.
 
 ### 5. Monitoring
 - During the party, you stay alert. If guests wander into areas they shouldn't, adjust your plan, maybe you close doors and politely request them to stay in common areas. OpSec is similar, it's a continuous process that adapts to new threats and adapts to keep everything secure.
 
 
-One of the key aspects, as mentioned, is **access control**. Determining who should have access to what. It includes the implementation of authentication mechanisms, such as multi-factor authentication, as well as authorization systems (to ensure that users can only access information and systems that they need for their roles). Regular audits of access rights are also crucial, ensuring that permissions that are no longer required are revoked.
+One of the key aspects, as mentioned, is access control. Determining who should have access to what. It includes the implementation of authentication mechanisms, such as multi-factor authentication, as well as authorization systems (to ensure that users can only access information and systems that they need for their roles). Regular audits of access rights are also crucial, ensuring that permissions that are no longer required are revoked.
 
 Another important component is **asset management**, specifically the maintaining of an up-to-date inventory of all information assets, including hardware, software and data. Understanding what assets exist, where, and their importance to the organization is crucial for implementing appropriate security measures.
 
-**Change management** is also a significant part of OpSec. Organizations frequently need to implement changes to their systems and processes. With OpSec, you ensure that these changes are made in a controlled manner with proper testing and approval processes in place. This helps prevent unintended security vulnerabilities from being introduced during updates or modifications to systems.
+**Change management** is also a significant part of OpSec. Organizations frequently need to implement changes to their systems and processes. With OpSec, you ensure that these changes are made in a controlled manner with proper testing and approval processes in place. This helps prevent unintended security vulnerabilitie from being introduced during updates or modifications to systems.
 
 Finally, this brings us to **security awareness training**, crucial in ensuring that all employees understand their role in maintaining the security of their organization. This includes educating staff about phishing attacks, the importance of strong passwords, and the proper handling of software information
 
@@ -251,3 +251,38 @@ A well-developed DR/BC strategy can mean the difference between an organisation 
 Typically falls to a dedicated team within an organization, often led by a Business Continuity Manager or a similar role. Working close with IT, operations and executive leadership to develop, implement and maintain DR/BC plans. They conduct risk assessments, identify critical business functions, set **Recovery Time Objectives (RTOs)** and **Recovery Point Objectives (RPOs)**, and design strategies to meet said objectives.
 
 Penetration testers can play a valuable role in this process, helping to identify vulnerabilities that could compromise DR and BC efforts and testing the effectiveness of recovery procedures.
+
+
+## Cloud Security
+In essence, the cloud is like a high-tech, shared storage facility where multiple persons store their data. Since multiple people use it, you must take steps to ensure that your data is accessible only to you. Cloud security is like the combination of locks, security cameras and guards at the storage facility that protect your belongings. It's all the measures taken to ensure the safety of your data and applications when stored in the cloud.
+
+Both you and the facility owner (cloud service provider) play a role in ensuring the safety of your data. The facility provides overall security (the infrastructure) while the individual is responsible for locking their 'storage unit' (their data and applications), this is called the **shared responsibility model**.
+
+Several things could compromise the safety of your belongings.
+- An unauthorized individual could gain access to your sensitive information (**a data breach**)
+- The facility's access systems may have flaws that allow unauthorized persons to enter e.g (**insecure APIs**)
+- Improper settings may unintentionally expose data to the public (**misconfigured cloud storage**)
+- Attackers may gain access to your account and access your data without your permission (**account hijacking**)
+
+### Key Areas of Cloud Security
+To protect against these threats, cloud security focuses on several key areas
+
+**Data protection** - Involves measures like encrypting the data both when it's at rest and in transit.
+
+**Identity and Access Management (IAM)** - Ensuring that only authorized individuals can enter the storage unit. It's like having a personalized key or access code that only you know.
+
+**Network security** - Comparabe to having secure hallways and monitored entrances in the facility, preventing unauthorized persons from 'wandering around'. This includes firewalls and VPNs that protect data as it moves through the network. (*wouldn't these also fall under Data protection?*)
+
+**Compliance** and **Governance** - Involves adhering to rules that everyone must follow, like not storing illegal items in the facility. In business terms, it means following laws and regulations about how data is handled and secured.
+
+
+### Responsibility
+1. **Cloud service providers** - Handle the overall security of the cloud, providing a afe environment for everyone.
+2. **You / Administrator** - are responsible for securing your own individual storage unit. Pragmatically, this means the implementation of strong passwords, user access management and safeguarding your data within the cloud.
+3. **Security teams** - within organizations plan and oversee these measures. They develop strategies, conduct risk assessments and ensure that both the technical and human elements of security are addressed effectively.
+
+The efficacy of these security measures rests on regular testing and vigilance, like the employment of penetration tester to simulate attacks and identify weaknesses before malicious actors can exploit them. 
+
+Cloud security requires constant attention and updates to protect against evolving cyber threats. This involves patching vulnerabilities, updating security protocols, monitoring for suspicious activities, and educating users about best practices. Both the cloud provider and the customer must be proactive in maintaining a secure environment, working together to ensure that all safeguards are current and effective.
+
+### Responsibility
