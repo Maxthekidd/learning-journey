@@ -26,7 +26,7 @@ Focuses on the proper handling of sensitive personal information.
 
 
 ## Processes in Information Security
-InfoSec involves a set of processes designed to protect an organization's data and InfoSys from unauth access, misuse, disclosure, destruction and disruption. Ensuring confidentiality, integrity and availability (the CIA Triad).
+InfoSec involves a set of processes designed to protect an organization's data and InfoSys from unauth access, misuse, disclosure, destruction and disruption. Ensuring **confidentiality**, **integrity** and **availability** (the CIA Triad).
 
 ### 1. Risk Assessment
 - Identifies and evaluates potential threats and vulnerabilities
@@ -88,7 +88,7 @@ Security awareness training platforms
 - Educate users about security best practices
 
 
-For penetration testing specifically, you need be familiar with many tools and OSes including but not limited to 
+For penetration testing specifically, you need be familiar with many tools and Operating Systems including but not limited to 
 
 - Linux, Windows, MacOS
 - Nmap: Network scanning and discovery
@@ -115,10 +115,10 @@ Several key elements work together to form a comprehensive protection strategy, 
 - Monitor network traffic for suspicious activities and take automated actions to detect or block potential threats.
 
 ### Virtual Private Networks (VPNs)
-- Provide secure, encrypted connections over public networks, ensuring data privacy and integrity during transmission. (e.g Global Protect VPN as we use at UKZN)
+- Provide secure, encrypted connections over public networks, ensuring data privacy and integrity during transmission. (e.g Global Protect VPN as we use at UKZN).
 
 ### Access control mechanisms
-- Includes authentication and authorization protocols to ensure only legitimate users can access network resources. e.g Login credentials and 2FA to access the *Learn* page
+- Includes authentication and authorization protocols to ensure only legitimate users can access network resources. e.g Login credentials and 2FA to access the *Learn* page.
 
 ### Encryption technologies
 - Protect sensetive data both in transit and at rest, rendering it unreadable to unauthorized parties.
@@ -133,20 +133,20 @@ Diligent mail carrier analogy, safeguarding the CIA triad, confidentiality, inte
 - Secure courier services for highly confidential documents = VPNs
 - Use of tamper-evident seals = Encryption technologies
 
-Cybersecurity threats can range from finacially motivated attacks, such as ransomware and data theft, to state-sponsered espionage and hackivism. Potential consequences can be extremely severe. Plus increasing adoption of cloud computing, IoT devices and remote work arrangements significantly expands the attack surface for potential threats.
+Cybersecurity threats can range from finacially motivated attacks, such as ransomware and data theft, to state-sponsored espionage and hackivism. Potential consequences can be extremely severe. Plus increasing adoption of cloud computing, IoT devices and remote work arrangements significantly expands the attack surface for potential threats.
 
 
 ### Responsibility
-Typically falls under the purview of an organization's IT department, specifically the network security team. Often led by a Network Security Manager who reports to the Chief Information Security Officer (CISO). 
+Typically falls under the purview of an organization's IT department, specifically the network security team. Often led by a **Network Security Manager** who reports to the **Chief Information Security Officer (CISO)**. 
 
 
 
 ## Application Security
 A critical component of information security and often a significant factor in breaches if not properly implemented. Focuses on protecting software applications from external threats throughout their entire lifecycle. Encompasses a wide range of tools and methodologies.
 
-Primary goal is to ensure that applications are developed, deployed and maintained in a manner that preserves confidentiality, integrity and availability (CIA Triad).
+Primary goal is to ensure that applications are developed, deployed and maintained in a manner that preserves **confidentiality**, **integrity** and **availability** (CIA Triad).
 
-It begins at the earliest stage of the software development lifecycle and continues. It involves a combination of secure conding practices, rigorous test procedures and the implementation of various security controls. Developers play a role by writing code that adheres to security practices and is resistant to common vulnerabilities such as SQL injection, cross-site scriptiong (XSS), and buffer overflows.
+It begins at the earliest stage of the software development lifecycle and continues. It involves a combination of secure coding practices, rigorous test procedures and the implementation of various security controls. Developers play a role by writing code that adheres to security practices and is resistant to common vulnerabilities such as SQL injection, cross-site scripting (XSS), and buffer overflows.
 
 House design analogy : Pseudo-code
 
@@ -171,7 +171,7 @@ if the test_if_locks_are_working() process goes wrong, e.g checker skips testing
 **Security by Design** - An approach where security is not built on to the app after the fact, but rather into it *ab initio*.
 However, security doesn't stop at the app's code.
 
-When creating an app, developers think about security from the planning stage, this can include
+When creating an app, developers think about security from the planning stage, this can include:
 
 -  Threat modeling: Like imagining the ways someone might break into the house
 - Secure code reviews: Checking for weak spots
@@ -181,10 +181,10 @@ When creating an app, developers think about security from the planning stage, t
 
 ### Application Security Responsibility
 Typically falls to several distinct roles within an organisation
-- App developers: writing secure code an implementing security features
-- Security architects: Design overall structure of application and supporting infrastructure
-- IT Ops teams: Maintain security of the production environment where applications run
-- Application Security Manager / CISO: Setting application security policies, ensuring compliance with relevant security standards and regulations.
+- **App developers**: writing secure code an implementing security features
+- **Security architects**: Design overall structure of application and supporting infrastructure
+- **IT Ops teams**: Maintain security of the production environment where applications run
+- **Application Security Manager / CISO**: Setting application security policies, ensuring compliance with relevant security standards and regulations.
 
 Testing the security of an application is also crucial, often done by specialized security or penetration testers, using a variety of tools. It is not a one-time effort, but an ongoing process, as new vulnurabilities and attack techniques are constantly emerging.
 
@@ -219,7 +219,7 @@ Another important component is **asset management**, specifically the maintainin
 
 **Change management** is also a significant part of OpSec. Organizations frequently need to implement changes to their systems and processes. With OpSec, you ensure that these changes are made in a controlled manner with proper testing and approval processes in place. This helps prevent unintended security vulnerabilitie from being introduced during updates or modifications to systems.
 
-Finally, this brings us to **security awareness training**, crucial in ensuring that all employees understand their role in maintaining the security of their organization. This includes educating staff about phishing attacks, the importance of strong passwords, and the proper handling of software information
+Finally, this brings us to **security awareness training**, crucial in ensuring that all employees understand their role in maintaining the security of their organization. This includes educating staff about phishing attacks, the importance of strong passwords, and the proper handling of software information.
 
 ### OpSec Responsibiliy
 Typically falls on the Information Security team, led by the CISO, who works closely with other departments such as IT, HR, and Legal to ensure that security measures are aligned with business needs and regulatory requirements, or an equivalent role.
@@ -232,7 +232,7 @@ Testing of Operational Security measures is often carried out my internal teams 
 ## Disaster Recovery and Business Continuity
 DR and BC are critical components of an organization's resilience strategy, designed to ensure that a company can continue to operate in the face of significant disruptions. Natural disasters like earthquakes or floods and man-made disasters like terrorist and cyber attacks. While often mentioned together, the two concepts have distinct focuses and methodologies. 
 
-The goal of Disaster Recovery is to minimize downtime and data loss, ensuring that the organization can quickly resume it's essential functions  A typical DR  plan includes detailed procedures for backing up data, replicating systems and failover to alternate sites or cloud environmrnts.
+The goal of **Disaster Recovery** is to minimize downtime and data loss, ensuring that the organization can quickly resume it's essential functions  A typical DR  plan includes detailed procedures for backing up data, replicating systems and failover to alternate sites or cloud environmrnts.
 
 The concert analogy
 - Hosting a big concern in a park, everything planned, but then it starts raining or there is a power outage.
@@ -284,5 +284,3 @@ To protect against these threats, cloud security focuses on several key areas
 The efficacy of these security measures rests on regular testing and vigilance, like the employment of penetration tester to simulate attacks and identify weaknesses before malicious actors can exploit them. 
 
 Cloud security requires constant attention and updates to protect against evolving cyber threats. This involves patching vulnerabilities, updating security protocols, monitoring for suspicious activities, and educating users about best practices. Both the cloud provider and the customer must be proactive in maintaining a secure environment, working together to ensure that all safeguards are current and effective.
-
-### Responsibility
