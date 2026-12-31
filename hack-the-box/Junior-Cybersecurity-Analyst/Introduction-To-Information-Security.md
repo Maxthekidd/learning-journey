@@ -289,4 +289,34 @@ Cloud security requires constant attention and updates to protect against evolvi
 ## Physical Security
 The protection of the actual hardware and facilities that store and process data, including computers, servers, server racks, network equipment and even printed documents. The goal is to prevent unauthorized physical access, which could lead to data breaches, theft, or damage.
 
-Physical security is a comprehensive approach involving a wide range of elements, from architectural considerations in building design to access control systems, surveillance, environmental controls and personnel security practices. The primary goal of physical security is to create layers of protective measures that deter, detect, delay, and respond to potential physical threats. This layered approach, often referred to as "defense in depth," ensures that if one security measure fails, others are in place to maintain protection. 
+Physical security is a comprehensive approach involving a wide range of elements, from architectural considerations in building design to access control systems, surveillance, environmental controls and personnel security practices. The primary goal of physical security is to create layers of protective measures that deter, detect, delay, and respond to potential physical threats. This layered approach, often referred to as "defense in depth," ensures that if one security measure fails, others are in place to maintain protection.
+
+It is crucial for several reasons:
+
+1. It protects valuable assets including expensive equipment and critical data stored on physical devices from theft or damage.
+2. It safeguards personnel, ensuring the safety of employees and visitors within a facility.
+3. It helps maintain operational continuity by preventing disruptions caused by physical security breaches.
+4. It often forms a critical part of regulatory compliance, with many industries required to implement specific physical security measures to protect sensitive information.
+
+### Responsibility
+Typically falls under the purview of a dedicated physical security team or department.  This team often reports to a Chief Security Officer (CSO) or a Chief Information Security Officer (CISO) in organizations where physical and information security are closely integrated. The physical security team works closely with facilities management, human resources, and IT departments to implement and maintain security measures. 
+
+However, the responsibility for physical security typically involves other several roles within an organization:
+
+- **Facilities Management Team**: They maintain the building and ensure that physical security measures are in place and functioning.
+- **IT Security Team**: They focus on securing the hardware and network equipment, often working closely with physical security teams.
+- **All Employees**: Everyone has a role in following security protocols, such as not propping open secure doors or sharing access cards.
+
+Testing physical security is a specialized field that requires a unique set of skills and knowledge. Penetration testers with the extended focus of physical tests, also known as Red Teamers, are professionals who simulate real-world attacks to identify vulnerabilities in physical security measures. Such physical vulnerabilities could be:
+- Unsecured access points
+- Weak lock
+- Inadequate perimeter security
+- Poor key management
+- Insufficient lighting
+- Exposed IT Infrastructure
+- Lack of visitor management
+- Unattended workstations
+
+These tests can range from attempting to bypass access control systems to social engineering attacks aimed at manipulating personnel into granting unauthorized access. Physical security testing also includes assessing the effectiveness of security cameras, testing the response times of security personnel, and evaluating the resilience of physical barriers.
+
+In the context of information security, physical security plays a crucial role in protecting the confidentiality, integrity, and availability of data. Even the most sophisticated cybersecurity measures can be rendered ineffective if an attacker gains physical access to systems or storage devices. Therefore, a comprehensive information security strategy must include robust physical security measures to truly protect an organization's information assets.
