@@ -284,3 +284,9 @@ To protect against these threats, cloud security focuses on several key areas
 The efficacy of these security measures rests on regular testing and vigilance, like the employment of penetration tester to simulate attacks and identify weaknesses before malicious actors can exploit them. 
 
 Cloud security requires constant attention and updates to protect against evolving cyber threats. This involves patching vulnerabilities, updating security protocols, monitoring for suspicious activities, and educating users about best practices. Both the cloud provider and the customer must be proactive in maintaining a secure environment, working together to ensure that all safeguards are current and effective.
+
+
+## Physical Security
+The protection of the actual hardware and facilities that store and process data, including computers, servers, server racks, network equipment and even printed documents. The goal is to prevent unauthorized physical access, which could lead to data breaches, theft, or damage.
+
+Physical security is a comprehensive approach involving a wide range of elements, from architectural considerations in building design to access control systems, surveillance, environmental controls and personnel security practices. The primary goal of physical security is to create layers of protective measures that deter, detect, delay, and respond to potential physical threats. This layered approach, often referred to as "defense in depth," ensures that if one security measure fails, others are in place to maintain protection. 
